@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SquareCalculator</string>
+    <string name="to_square">Возвести в квадрат</string>
+    <string name="input">Введите число</string>
+</resources>
